@@ -39,9 +39,3 @@ Thumbs.db
 
 # Log files
 *.log
-
-# Large data files (optional - remove line below if you want to commit CSV)
-var_results_full.csv
-
-# GitHub metadata (empty folder)
-.github/appmod/
